@@ -235,5 +235,4 @@ variance — the paper's Figure 1 and Figure 2 findings.
 
 MIT (see [LICENSE](LICENSE)).
 
-#   L l o y d  
- 
+#
