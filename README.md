@@ -212,6 +212,12 @@ pytest                                  # full suite
 python benchmarks/reproduce_paper_figures.py   # tables + Fig 1/2 plot + batch speedup
 ```
 
+CI (GitHub Actions, `.github/workflows/ci.yml`): the test suite runs on
+Python 3.9–3.12 (ubuntu-latest) plus one windows-latest entry, and a smoke
+job verifies that the README quick-start runs as-is and that
+`benchmarks/reproduce_paper_figures.py` executes end-to-end at reduced
+sizes.
+
 The Figure 1/2 qualitative reproduction (bias/std of inner-product
 estimates vs. average inner product, measured at `d=512`, n=4096):
 

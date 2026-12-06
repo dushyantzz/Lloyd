@@ -1,0 +1,87 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    name: pytest (py${{ matrix.python-version }} / ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+        include:
+          # The project is developed on Windows; keep one Windows entry so
+          # cross-platform behavior stays covered.
+          - os: windows-latest
+            python-version: "3.12"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install package (editable) with dev extras
+        run: python -m pip install -e ".[dev]"
+
+      - name: Import from outside the source tree
+        # Guards the `pip install -e .` acceptance criterion: the package
+        # must be importable without the CWD being the repo root.
+        shell: bash
+        run: |
+          cd "${RUNNER_TEMP}"
+          python -c "import turboquant; print(turboquant.__version__)"
+
+      - name: Run test suite
+        run: python -m pytest -q --durations=10
+
+  smoke:
+    name: quick-start + benchmark smoke run
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install package with benchmark extras
+        run: python -m pip install -e ".[bench]"
+
+      - name: README quick-start runs as-is
+        shell: bash
+        run: |
+          python - <<'EOF'
+          import numpy as np
+          from turboquant import TurboQuantMSE, TurboQuantProd
+
+          rng = np.random.default_rng(42)
+          vector = rng.standard_normal(1536)
+
+          # MSE-optimal quantizer (Algorithm 1)
+          q = TurboQuantMSE(dim=1536, bit_width=4)
+          codes = q.quantize(vector)
+          reconstructed = q.dequantize(codes)
+
+          # Unbiased inner-product quantizer (Algorithm 2)
+          qp = TurboQuantProd(dim=1536, bit_width=4)
+          codes = qp.quantize(vector)
+          reconstructed = qp.dequantize(codes)
+          query = rng.standard_normal(1536)
+          estimate = qp.estimate_inner_product(codes, query)
+          print("quick-start OK; IP estimate:", estimate)
+          EOF
+
+      - name: benchmarks/reproduce_paper_figures.py end-to-end (small sizes)
+        # Scaled-down sizes keep CI fast; the full-size run is meant for
+        # local reproduction (see README results tables).
+        run: >
+          python benchmarks/reproduce_paper_figures.py
+          --dim 256 --n 1024 --n-pairs 256 --n-instances 2 --n-batch 200
