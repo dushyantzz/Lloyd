@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-12-06T17:56:09.349137+00:00",
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "numpy": "2.5.5",
+    "track": "vector_search",
+    "purpose": "table2_indexing_time_reproduction",
+    "dataset": "sift-128-euclidean",
+    "dim": 128,
+    "n_points": 50000,
+    "seeds": [
+      0,
+      1
+    ],
+    "rabitq": "paper-reported values only; not reproduced here"
+  },
+  "rows": [
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant",
+        "bit_width": 2,
+        "dataset": "sift-128-euclidean",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 10000,
+        "extra": {
+          "dim": 128,
+          "metric": "euclidean",
+          "description": "b=2 (Prod for cosine / MSE for euclidean)"
+        }
+      },
+      "label": "turboquant | b=2 | dataset=sift-128-euclidean | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.3876843999605626,
+        "index_time_s": 0.3876843999605626,
+        "query_time_s": 28.5722465000581,
+        "qps": 349.98998066111693,
+        "bytes_per_vector": 36.0,
+        "compression_ratio": 14.222222222222221,
+        "recall_at_10": 0.54279,
+        "index_time_per_vector_s": 7.753687999211252e-06
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant",
+        "bit_width": 2,
+        "dataset": "sift-128-euclidean",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 10000,
+        "extra": {
+          "dim": 128,
+          "metric": "euclidean",
+          "description": "b=2 (Prod for cosine / MSE for euclidean)"
+        }
+      },
+      "label": "turboquant | b=2 | dataset=sift-128-euclidean | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.3563449999783188,
+        "index_time_s": 0.3563449999783188,
+        "query_time_s": 27.857602900010534,
+        "qps": 358.9684308406959,
+        "bytes_per_vector": 36.0,
+        "compression_ratio": 14.222222222222221,
+        "recall_at_10": 0.54358,
+        "index_time_per_vector_s": 7.126899999566376e-06
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq",
+        "bit_width": 2,
+        "dataset": "sift-128-euclidean",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 10000,
+        "extra": {
+          "dim": 128,
+          "metric": "euclidean",
+          "description": "b=2 matched (256-centroid subquantizers)"
+        }
+      },
+      "label": "pq | b=2 | dataset=sift-128-euclidean | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 51.81395410001278,
+        "index_time_s": 51.81395410001278,
+        "query_time_s": 335.7825499000028,
+        "qps": 29.781178333948667,
+        "bytes_per_vector": 32.0,
+        "compression_ratio": 16.0,
+        "recall_at_10": 0.77822,
+        "index_time_per_vector_s": 0.0010362790820002555
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq",
+        "bit_width": 2,
+        "dataset": "sift-128-euclidean",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 10000,
+        "extra": {
+          "dim": 128,
+          "metric": "euclidean",
+          "description": "b=2 matched (256-centroid subquantizers)"
+        }
+      },
+      "label": "pq | b=2 | dataset=sift-128-euclidean | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 61.51622160000261,
+        "index_time_s": 61.51622160000261,
+        "query_time_s": 350.97944540006574,
+        "qps": 28.49169696704446,
+        "bytes_per_vector": 32.0,
+        "compression_ratio": 16.0,
+        "recall_at_10": 0.77847,
+        "index_time_per_vector_s": 0.0012303244320000521
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "full_precision",
+        "bit_width": null,
+        "dataset": "sift-128-euclidean",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 10000,
+        "extra": {
+          "dim": 128,
+          "metric": "euclidean",
+          "description": "reference"
+        }
+      },
+      "label": "full_precision | dataset=sift-128-euclidean | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.0,
+        "index_time_s": 0.0,
+        "query_time_s": 8.782807000097819,
+        "qps": 1138.5881529548155,
+        "bytes_per_vector": 512.0,
+        "compression_ratio": 1.0,
+        "recall_at_10": 1.0,
+        "index_time_per_vector_s": 0.0
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "full_precision",
+        "bit_width": null,
+        "dataset": "sift-128-euclidean",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 10000,
+        "extra": {
+          "dim": 128,
+          "metric": "euclidean",
+          "description": "reference"
+        }
+      },
+      "label": "full_precision | dataset=sift-128-euclidean | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.0,
+        "index_time_s": 0.0,
+        "query_time_s": 9.108418400050141,
+        "qps": 1097.8854462751679,
+        "bytes_per_vector": 512.0,
+        "compression_ratio": 1.0,
+        "recall_at_10": 1.0,
+        "index_time_per_vector_s": 0.0
+      }
+    }
+  ]
+}

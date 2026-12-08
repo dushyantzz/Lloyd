@@ -1,0 +1,9 @@
+track,method,dataset,seed,n_points,n_queries,extra,label,index_time_s,qps,recall_at_1,recall_at_10,recall_at_100,bytes_per_vector,compression_ratio,effective_bits_per_dim,bit_width,outlier_fraction,outlier_bit_width,regular_bit_width
+vector_search,full_precision,sift-128-euclidean,0,10000,200,{},full_precision | dataset=sift-128-euclidean | n=10000 | seed=0,0.0,3352.543407103328,1.0,1.0,1.0,512.0,1.0,32.0,,,,
+vector_search,full_precision,sift-128-euclidean,1,10000,200,{},full_precision | dataset=sift-128-euclidean | n=10000 | seed=1,0.0,3317.9821319005587,1.0,1.0,1.0,512.0,1.0,32.0,,,,
+vector_search,tq2,sift-128-euclidean,0,10000,200,{},tq2 | b=2 | dataset=sift-128-euclidean | n=10000 | seed=0,0.08129090000875294,3431.732544820926,0.545,0.634,0.7367,36.0,14.222222222222221,2.0,2.0,,,
+vector_search,tq2,sift-128-euclidean,1,10000,200,{},tq2 | b=2 | dataset=sift-128-euclidean | n=10000 | seed=1,0.06501719995867461,2563.6029870565444,0.51,0.636,0.73525,36.0,14.222222222222221,2.0,2.0,,,
+vector_search,tq_mixed2.5,sift-128-euclidean,0,10000,200,{},tq_mixed2.5 | b=2.5 | out=0.25@4b/2b | dataset=sift-128-euclidean | n=10000 | seed=0,0.10926439997274429,3608.0372662095856,0.67,0.7245,0.807,48.0,10.666666666666666,2.5,2.5,0.25,4,2
+vector_search,tq_mixed2.5,sift-128-euclidean,1,10000,200,{},tq_mixed2.5 | b=2.5 | out=0.25@4b/2b | dataset=sift-128-euclidean | n=10000 | seed=1,0.09937929990701377,3177.6294838200865,0.65,0.7365,0.80405,48.0,10.666666666666666,2.5,2.5,0.25,4,2
+vector_search,sq8,sift-128-euclidean,0,10000,200,{},sq8 | dataset=sift-128-euclidean | n=10000 | seed=0,0.00998149998486042,3021.0750187279064,0.99,0.9915,0.9961,128.0,4.0,8.0,,,,
+vector_search,sq8,sift-128-euclidean,1,10000,200,{},sq8 | dataset=sift-128-euclidean | n=10000 | seed=1,0.007179499953053892,6912.020360472573,0.99,0.9915,0.9961,128.0,4.0,8.0,,,,

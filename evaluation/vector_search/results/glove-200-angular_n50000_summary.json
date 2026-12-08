@@ -1,0 +1,1180 @@
+{
+  "results_file": "C:\\Users\\Shubham\\Desktop\\Lloyd\\evaluation\\vector_search\\results\\glove-200-angular_n50000.json",
+  "rows": [
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "full_precision",
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "full_precision",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 800.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          800.0,
+          800.0,
+          800.0
+        ],
+        "compression_ratio": 1.0,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "index_time_s": 0.0,
+        "index_time_s_std": 0.0,
+        "index_time_s_seeds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "indexing_time_s": 0.0,
+        "indexing_time_s_std": 0.0,
+        "indexing_time_s_seeds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qps": 1229.6385392944815,
+        "qps_std": 225.28049925839824,
+        "qps_seeds": [
+          1038.5404434815362,
+          1478.035360094814,
+          1172.3398143070945
+        ],
+        "query_time_s": 0.41540976668087143,
+        "query_time_s_std": 0.07222019537459982,
+        "query_time_s_seeds": [
+          0.48144490004051477,
+          0.33828689996153116,
+          0.4264975000405684
+        ],
+        "recall_at_1": 1.0,
+        "recall_at_1_std": 0.0,
+        "recall_at_1_seeds": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "recall_at_10": 1.0,
+        "recall_at_10_std": 0.0,
+        "recall_at_10_seeds": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "recall_at_100": 1.0,
+        "recall_at_100_std": 0.0,
+        "recall_at_100_seeds": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "degradation_flag": "baseline"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "sq8",
+        "bit_width": 8.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "sq8",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 200.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          200.0,
+          200.0,
+          200.0
+        ],
+        "compression_ratio": 4.0,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "index_time_s": 0.06163723336067051,
+        "index_time_s_std": 0.010970327944785276,
+        "index_time_s_seeds": [
+          0.07430390000808984,
+          0.05518240004312247,
+          0.05542540003079921
+        ],
+        "indexing_time_s": 0.06163723336067051,
+        "indexing_time_s_std": 0.010970327944785276,
+        "indexing_time_s_seeds": [
+          0.07430390000808984,
+          0.05518240004312247,
+          0.05542540003079921
+        ],
+        "qps": 1734.6392995981425,
+        "qps_std": 142.152876562311,
+        "qps_seeds": [
+          1625.86081207893,
+          1682.572586245364,
+          1895.4845004701342
+        ],
+        "query_time_s": 0.2894927333497132,
+        "query_time_s_std": 0.022858997227720543,
+        "query_time_s_seeds": [
+          0.30752939998637885,
+          0.29716399998869747,
+          0.26378480007406324
+        ],
+        "recall_at_1": 0.968,
+        "recall_at_1_std": 0.0,
+        "recall_at_1_seeds": [
+          0.968,
+          0.968,
+          0.968
+        ],
+        "recall_at_10": 0.9844,
+        "recall_at_10_std": 0.0,
+        "recall_at_10_seeds": [
+          0.9844,
+          0.9844,
+          0.9844
+        ],
+        "recall_at_100": 0.9884400000000001,
+        "recall_at_100_std": 1.3597399555105182e-16,
+        "recall_at_100_seeds": [
+          0.98844,
+          0.98844,
+          0.98844
+        ],
+        "degradation_flag": "recall_at_1 dropped 3.20% > 1% threshold; recall_at_10 dropped 1.56% > 1% threshold; recall_at_100 dropped 1.16% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "bq",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "bq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 29.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          29.0,
+          29.0,
+          29.0
+        ],
+        "compression_ratio": 27.586206896551726,
+        "compression_ratio_std": 4.351167857633658e-15,
+        "compression_ratio_seeds": [
+          27.586206896551722,
+          27.586206896551722,
+          27.586206896551722
+        ],
+        "index_time_s": 0.14761819997026274,
+        "index_time_s_std": 0.006737815754210224,
+        "index_time_s_seeds": [
+          0.14787999994587153,
+          0.1407532999292016,
+          0.1542213000357151
+        ],
+        "indexing_time_s": 0.14761819997026274,
+        "indexing_time_s_std": 0.006737815754210224,
+        "indexing_time_s_seeds": [
+          0.14787999994587153,
+          0.1407532999292016,
+          0.1542213000357151
+        ],
+        "qps": 921.3169044779328,
+        "qps_std": 45.86946704117224,
+        "qps_seeds": [
+          928.3990778677601,
+          872.3182538172882,
+          963.2333817487497
+        ],
+        "query_time_s": 0.5436106000173216,
+        "query_time_s_std": 0.02740128960057162,
+        "query_time_s_seeds": [
+          0.5385615000268444,
+          0.573185299988836,
+          0.5190850000362843
+        ],
+        "recall_at_1": 0.248,
+        "recall_at_1_std": 0.0,
+        "recall_at_1_seeds": [
+          0.248,
+          0.248,
+          0.248
+        ],
+        "recall_at_10": 0.345,
+        "recall_at_10_std": 0.0,
+        "recall_at_10_seeds": [
+          0.345,
+          0.345,
+          0.345
+        ],
+        "recall_at_100": 0.39106,
+        "recall_at_100_std": 0.0,
+        "recall_at_100_seeds": [
+          0.39106,
+          0.39106,
+          0.39106
+        ],
+        "degradation_flag": "recall_at_1 dropped 75.20% > 1% threshold; recall_at_10 dropped 65.50% > 1% threshold; recall_at_100 dropped 60.89% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 33.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          33.0,
+          33.0,
+          33.0
+        ],
+        "compression_ratio": 24.24242424242424,
+        "compression_ratio_std": 4.351167857633658e-15,
+        "compression_ratio_seeds": [
+          24.242424242424242,
+          24.242424242424242,
+          24.242424242424242
+        ],
+        "index_time_s": 0.2954596000102659,
+        "index_time_s_std": 0.05222464875388525,
+        "index_time_s_seeds": [
+          0.35572180000599474,
+          0.26338829996529967,
+          0.2672687000595033
+        ],
+        "indexing_time_s": 0.2954596000102659,
+        "indexing_time_s_std": 0.05222464875388525,
+        "indexing_time_s_seeds": [
+          0.35572180000599474,
+          0.26338829996529967,
+          0.2672687000595033
+        ],
+        "qps": 744.3277760149076,
+        "qps_std": 23.568418142441573,
+        "qps_seeds": [
+          728.0547905288078,
+          771.3550811085119,
+          733.5734564074031
+        ],
+        "query_time_s": 0.6721887999835113,
+        "query_time_s_std": 0.020926392746535794,
+        "query_time_s_seeds": [
+          0.6867614999646321,
+          0.6482099000131711,
+          0.6815949999727309
+        ],
+        "recall_at_1": 0.15866666666666665,
+        "recall_at_1_std": 0.019731531449264983,
+        "recall_at_1_seeds": [
+          0.136,
+          0.168,
+          0.172
+        ],
+        "recall_at_10": 0.1894,
+        "recall_at_10_std": 0.003934463114581201,
+        "recall_at_10_seeds": [
+          0.19,
+          0.1852,
+          0.193
+        ],
+        "recall_at_100": 0.22979333333333332,
+        "recall_at_100_std": 0.0028441050144699877,
+        "recall_at_100_seeds": [
+          0.23166,
+          0.22652,
+          0.2312
+        ],
+        "degradation_flag": "recall_at_1 dropped 84.13% > 1% threshold; recall_at_10 dropped 81.06% > 1% threshold; recall_at_100 dropped 77.02% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 25.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          25.0,
+          25.0,
+          25.0
+        ],
+        "compression_ratio": 32.0,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          32.0,
+          32.0,
+          32.0
+        ],
+        "index_time_s": 19.904927333351225,
+        "index_time_s_std": 0.46250503385153446,
+        "index_time_s_seeds": [
+          20.390425899997354,
+          19.854867600020953,
+          19.469488500035368
+        ],
+        "indexing_time_s": 19.904927333351225,
+        "indexing_time_s_std": 0.46250503385153446,
+        "indexing_time_s_seeds": [
+          20.390425899997354,
+          19.854867600020953,
+          19.469488500035368
+        ],
+        "qps": 158.815766046036,
+        "qps_std": 9.977634598680194,
+        "qps_seeds": [
+          156.13510408242612,
+          150.4522972173326,
+          169.85989683834927
+        ],
+        "query_time_s": 3.1564232333330438,
+        "query_time_s_std": 0.19397737399389234,
+        "query_time_s_seeds": [
+          3.2023547999560833,
+          3.323312500026077,
+          2.943602400016971
+        ],
+        "recall_at_1": 0.3,
+        "recall_at_1_std": 0.014000000000000012,
+        "recall_at_1_seeds": [
+          0.286,
+          0.3,
+          0.314
+        ],
+        "recall_at_10": 0.38753333333333334,
+        "recall_at_10_std": 0.00533041586870418,
+        "recall_at_10_seeds": [
+          0.3936,
+          0.3836,
+          0.3854
+        ],
+        "recall_at_100": 0.45813333333333334,
+        "recall_at_100_std": 0.0031018918958167015,
+        "recall_at_100_seeds": [
+          0.4616,
+          0.45718,
+          0.45562
+        ],
+        "degradation_flag": "recall_at_1 dropped 70.00% > 1% threshold; recall_at_10 dropped 61.25% > 1% threshold; recall_at_100 dropped 54.19% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 58.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          58.0,
+          58.0,
+          58.0
+        ],
+        "compression_ratio": 13.793103448275863,
+        "compression_ratio_std": 2.175583928816829e-15,
+        "compression_ratio_seeds": [
+          13.793103448275861,
+          13.793103448275861,
+          13.793103448275861
+        ],
+        "index_time_s": 0.6130402000077689,
+        "index_time_s_std": 0.04260814420100874,
+        "index_time_s_seeds": [
+          0.5675273999804631,
+          0.6196134999627247,
+          0.6519797000801191
+        ],
+        "indexing_time_s": 0.6130402000077689,
+        "indexing_time_s_std": 0.04260814420100874,
+        "indexing_time_s_seeds": [
+          0.5675273999804631,
+          0.6196134999627247,
+          0.6519797000801191
+        ],
+        "qps": 624.6914423592107,
+        "qps_std": 90.67960492505608,
+        "qps_seeds": [
+          520.027074687522,
+          674.4124283323032,
+          679.6348240578068
+        ],
+        "query_time_s": 0.8128545666501547,
+        "query_time_s_std": 0.128752188254581,
+        "query_time_s_seeds": [
+          0.9614884000038728,
+          0.7413860999513417,
+          0.7356891999952495
+        ],
+        "recall_at_1": 0.294,
+        "recall_at_1_std": 0.011135528725660053,
+        "recall_at_1_seeds": [
+          0.306,
+          0.284,
+          0.292
+        ],
+        "recall_at_10": 0.3524,
+        "recall_at_10_std": 0.008265591327908736,
+        "recall_at_10_seeds": [
+          0.3592,
+          0.3548,
+          0.3432
+        ],
+        "recall_at_100": 0.40526666666666666,
+        "recall_at_100_std": 0.004051929581487488,
+        "recall_at_100_seeds": [
+          0.40964,
+          0.40164,
+          0.40452
+        ],
+        "degradation_flag": "recall_at_1 dropped 70.60% > 1% threshold; recall_at_10 dropped 64.76% > 1% threshold; recall_at_100 dropped 59.47% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 50.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          50.0,
+          50.0,
+          50.0
+        ],
+        "compression_ratio": 16.0,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          16.0,
+          16.0,
+          16.0
+        ],
+        "index_time_s": 37.228711066612355,
+        "index_time_s_std": 0.21569945655314923,
+        "index_time_s_seeds": [
+          37.25376280001365,
+          37.00157959992066,
+          37.43079079990275
+        ],
+        "indexing_time_s": 37.228711066612355,
+        "indexing_time_s_std": 0.21569945655314923,
+        "indexing_time_s_seeds": [
+          37.25376280001365,
+          37.00157959992066,
+          37.43079079990275
+        ],
+        "qps": 87.66784502774601,
+        "qps_std": 0.3884464729007709,
+        "qps_seeds": [
+          88.11231627677743,
+          87.39341128164162,
+          87.497807524819
+        ],
+        "query_time_s": 5.703419866622426,
+        "query_time_s_std": 0.02521196226699019,
+        "query_time_s_seeds": [
+          5.674575599958189,
+          5.721255099982955,
+          5.7144288999261335
+        ],
+        "recall_at_1": 0.5673333333333334,
+        "recall_at_1_std": 0.00901849950564574,
+        "recall_at_1_seeds": [
+          0.568,
+          0.576,
+          0.558
+        ],
+        "recall_at_10": 0.6431333333333333,
+        "recall_at_10_std": 0.0017243356208503707,
+        "recall_at_10_seeds": [
+          0.6428,
+          0.6416,
+          0.645
+        ],
+        "recall_at_100": 0.69572,
+        "recall_at_100_std": 0.0007453858061433459,
+        "recall_at_100_seeds": [
+          0.69486,
+          0.69612,
+          0.69618
+        ],
+        "degradation_flag": "recall_at_1 dropped 43.27% > 1% threshold; recall_at_10 dropped 35.69% > 1% threshold; recall_at_100 dropped 30.43% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 83.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          83.0,
+          83.0,
+          83.0
+        ],
+        "compression_ratio": 9.63855421686747,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          9.63855421686747,
+          9.63855421686747,
+          9.63855421686747
+        ],
+        "index_time_s": 0.6478983333411937,
+        "index_time_s_std": 0.05177314343694724,
+        "index_time_s_seeds": [
+          0.5903583000181243,
+          0.6626213999697939,
+          0.690715300035663
+        ],
+        "indexing_time_s": 0.6478983333411937,
+        "indexing_time_s_std": 0.05177314343694724,
+        "indexing_time_s_seeds": [
+          0.5903583000181243,
+          0.6626213999697939,
+          0.690715300035663
+        ],
+        "qps": 575.0070479959429,
+        "qps_std": 35.85781859940061,
+        "qps_seeds": [
+          605.1474568837143,
+          584.5224077873149,
+          535.3512793167995
+        ],
+        "query_time_s": 0.8718700999937331,
+        "query_time_s_std": 0.0557174795506811,
+        "query_time_s_seeds": [
+          0.8262449000030756,
+          0.8553991999942809,
+          0.9339661999838427
+        ],
+        "recall_at_1": 0.48866666666666664,
+        "recall_at_1_std": 0.013012814197295436,
+        "recall_at_1_seeds": [
+          0.488,
+          0.502,
+          0.476
+        ],
+        "recall_at_10": 0.5480666666666667,
+        "recall_at_10_std": 0.006646302230062475,
+        "recall_at_10_seeds": [
+          0.5404,
+          0.5522,
+          0.5516
+        ],
+        "recall_at_100": 0.6036,
+        "recall_at_100_std": 3.999999999998449e-05,
+        "recall_at_100_seeds": [
+          0.60356,
+          0.6036,
+          0.60364
+        ],
+        "degradation_flag": "recall_at_1 dropped 51.13% > 1% threshold; recall_at_10 dropped 45.19% > 1% threshold; recall_at_100 dropped 39.64% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 75.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          75.0,
+          75.0,
+          75.0
+        ],
+        "compression_ratio": 10.666666666666666,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          10.666666666666666,
+          10.666666666666666,
+          10.666666666666666
+        ],
+        "index_time_s": 57.017134799971245,
+        "index_time_s_std": 7.86945870116308,
+        "index_time_s_seeds": [
+          54.0206033999566,
+          51.08613539999351,
+          65.94466559996363
+        ],
+        "indexing_time_s": 57.017134799971245,
+        "indexing_time_s_std": 7.86945870116308,
+        "indexing_time_s_seeds": [
+          54.0206033999566,
+          51.08613539999351,
+          65.94466559996363
+        ],
+        "qps": 51.00889947229056,
+        "qps_std": 20.41601781480756,
+        "qps_seeds": [
+          62.65556672361097,
+          62.93606273734598,
+          27.435068955914726
+        ],
+        "query_time_s": 11.383185666675368,
+        "query_time_s_std": 5.925081283704138,
+        "query_time_s_seeds": [
+          7.98013689997606,
+          7.94457070005592,
+          18.224849399994127
+        ],
+        "recall_at_1": 0.7186666666666666,
+        "recall_at_1_std": 0.013613718571108104,
+        "recall_at_1_seeds": [
+          0.714,
+          0.708,
+          0.734
+        ],
+        "recall_at_10": 0.7832666666666667,
+        "recall_at_10_std": 0.002274496281230973,
+        "recall_at_10_seeds": [
+          0.7814,
+          0.7826,
+          0.7858
+        ],
+        "recall_at_100": 0.8193666666666667,
+        "recall_at_100_std": 0.001307261769246439,
+        "recall_at_100_seeds": [
+          0.81824,
+          0.81906,
+          0.8208
+        ],
+        "degradation_flag": "recall_at_1 dropped 28.13% > 1% threshold; recall_at_10 dropped 21.67% > 1% threshold; recall_at_100 dropped 18.06% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 108.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          108.0,
+          108.0,
+          108.0
+        ],
+        "compression_ratio": 7.407407407407407,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          7.407407407407407,
+          7.407407407407407,
+          7.407407407407407
+        ],
+        "index_time_s": 0.8316928333758066,
+        "index_time_s_std": 0.072029117291789,
+        "index_time_s_seeds": [
+          0.7503208999987692,
+          0.8872835000511259,
+          0.8574741000775248
+        ],
+        "indexing_time_s": 0.8316928333758066,
+        "indexing_time_s_std": 0.072029117291789,
+        "indexing_time_s_seeds": [
+          0.7503208999987692,
+          0.8872835000511259,
+          0.8574741000775248
+        ],
+        "qps": 401.6592994523578,
+        "qps_std": 56.276321833955734,
+        "qps_seeds": [
+          453.64813852195005,
+          341.90255093530703,
+          409.4272088998164
+        ],
+        "query_time_s": 1.2619330333157752,
+        "query_time_s_std": 0.18353347451114108,
+        "query_time_s_seeds": [
+          1.102175800013356,
+          1.4624049999983981,
+          1.2212182999355718
+        ],
+        "recall_at_1": 0.6553333333333334,
+        "recall_at_1_std": 0.009018499505645797,
+        "recall_at_1_seeds": [
+          0.646,
+          0.656,
+          0.664
+        ],
+        "recall_at_10": 0.7244666666666667,
+        "recall_at_10_std": 0.006658328118479399,
+        "recall_at_10_seeds": [
+          0.7318,
+          0.7228,
+          0.7188
+        ],
+        "recall_at_100": 0.76852,
+        "recall_at_100_std": 0.0004014971979977394,
+        "recall_at_100_seeds": [
+          0.7688,
+          0.7687,
+          0.76806
+        ],
+        "degradation_flag": "recall_at_1 dropped 34.47% > 1% threshold; recall_at_10 dropped 27.55% > 1% threshold; recall_at_100 dropped 23.15% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 100.0,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "compression_ratio": 8.0,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          8.0,
+          8.0,
+          8.0
+        ],
+        "index_time_s": 77.38742463333377,
+        "index_time_s_std": 7.328654232746002,
+        "index_time_s_seeds": [
+          85.83933220000472,
+          72.79661920003127,
+          73.52632249996532
+        ],
+        "indexing_time_s": 77.38742463333377,
+        "indexing_time_s_std": 7.328654232746002,
+        "indexing_time_s_seeds": [
+          85.83933220000472,
+          72.79661920003127,
+          73.52632249996532
+        ],
+        "qps": 29.380879391761976,
+        "qps_std": 0.24816837774373096,
+        "qps_seeds": [
+          29.116186429912663,
+          29.608308839996944,
+          29.418142905376317
+        ],
+        "query_time_s": 17.018681466657046,
+        "query_time_s_std": 0.14402209569827173,
+        "query_time_s_seeds": [
+          17.172578600002453,
+          16.887151599978097,
+          16.996314199990593
+        ],
+        "recall_at_1": 0.844,
+        "recall_at_1_std": 0.017776388834631195,
+        "recall_at_1_seeds": [
+          0.824,
+          0.858,
+          0.85
+        ],
+        "recall_at_10": 0.8837999999999999,
+        "recall_at_10_std": 0.004927473997901925,
+        "recall_at_10_seeds": [
+          0.8786,
+          0.8884,
+          0.8844
+        ],
+        "recall_at_100": 0.9093399999999999,
+        "recall_at_100_std": 0.0006636264009214768,
+        "recall_at_100_seeds": [
+          0.91004,
+          0.90872,
+          0.90926
+        ],
+        "degradation_flag": "recall_at_1 dropped 15.60% > 1% threshold; recall_at_10 dropped 11.62% > 1% threshold; recall_at_100 dropped 9.07% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2.5_split",
+        "bit_width": 2.5,
+        "dataset": "glove-200-angular",
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 4,
+        "regular_bit_width": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 70.5,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          70.5,
+          70.5,
+          70.5
+        ],
+        "compression_ratio": 11.347517730496454,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          11.347517730496454,
+          11.347517730496454,
+          11.347517730496454
+        ],
+        "index_time_s": 1.205386266655599,
+        "index_time_s_std": 0.013369641305439568,
+        "index_time_s_seeds": [
+          1.2206628000130877,
+          1.1958198000211269,
+          1.1996761999325827
+        ],
+        "indexing_time_s": 1.205386266655599,
+        "indexing_time_s_std": 0.013369641305439568,
+        "indexing_time_s_seeds": [
+          1.2206628000130877,
+          1.1958198000211269,
+          1.1996761999325827
+        ],
+        "qps": 1487.88836579331,
+        "qps_std": 251.04194674242098,
+        "qps_seeds": [
+          1432.8856421258256,
+          1268.908319979146,
+          1761.8711352749583
+        ],
+        "query_time_s": 0.3422583000501618,
+        "query_time_s_std": 0.0554285862120003,
+        "query_time_s_seeds": [
+          0.34894620010163635,
+          0.39403950003907084,
+          0.28378920000977814
+        ],
+        "recall_at_1": 0.34400000000000003,
+        "recall_at_1_std": 0.010392304845413241,
+        "recall_at_1_seeds": [
+          0.338,
+          0.356,
+          0.338
+        ],
+        "recall_at_10": 0.4298666666666667,
+        "recall_at_10_std": 0.0067002487516011795,
+        "recall_at_10_seeds": [
+          0.4328,
+          0.4346,
+          0.4222
+        ],
+        "recall_at_100": 0.48503999999999997,
+        "recall_at_100_std": 0.0030673115264022244,
+        "recall_at_100_seeds": [
+          0.48726,
+          0.48154,
+          0.48632
+        ],
+        "degradation_flag": "recall_at_1 dropped 65.60% > 1% threshold; recall_at_10 dropped 57.01% > 1% threshold; recall_at_100 dropped 51.50% > 1% threshold"
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3.5_split",
+        "bit_width": 3.5,
+        "dataset": "glove-200-angular",
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 5,
+        "regular_bit_width": 3,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        },
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "metrics": {
+        "bytes_per_vector": 95.5,
+        "bytes_per_vector_std": 0.0,
+        "bytes_per_vector_seeds": [
+          95.5,
+          95.5,
+          95.5
+        ],
+        "compression_ratio": 8.37696335078534,
+        "compression_ratio_std": 0.0,
+        "compression_ratio_seeds": [
+          8.37696335078534,
+          8.37696335078534,
+          8.37696335078534
+        ],
+        "index_time_s": 1.2219403999624774,
+        "index_time_s_std": 0.03294008578346106,
+        "index_time_s_seeds": [
+          1.1873254999518394,
+          1.2529008999699727,
+          1.22559479996562
+        ],
+        "indexing_time_s": 1.2219403999624774,
+        "indexing_time_s_std": 0.03294008578346106,
+        "indexing_time_s_seeds": [
+          1.1873254999518394,
+          1.2529008999699727,
+          1.22559479996562
+        ],
+        "qps": 1493.1138914281382,
+        "qps_std": 86.44609256444367,
+        "qps_seeds": [
+          1418.1412025366396,
+          1587.6725484251087,
+          1473.527923322666
+        ],
+        "query_time_s": 0.33560743334237486,
+        "query_time_s_std": 0.019096754830767573,
+        "query_time_s_seeds": [
+          0.3525742000201717,
+          0.31492639996577054,
+          0.33932170004118234
+        ],
+        "recall_at_1": 0.5553333333333333,
+        "recall_at_1_std": 0.01962990915244723,
+        "recall_at_1_seeds": [
+          0.544,
+          0.544,
+          0.578
+        ],
+        "recall_at_10": 0.6242666666666666,
+        "recall_at_10_std": 0.0038436094147731854,
+        "recall_at_10_seeds": [
+          0.6208,
+          0.6284,
+          0.6236
+        ],
+        "recall_at_100": 0.6734733333333334,
+        "recall_at_100_std": 0.004893110803296137,
+        "recall_at_100_seeds": [
+          0.67516,
+          0.66796,
+          0.6773
+        ],
+        "degradation_flag": "recall_at_1 dropped 44.47% > 1% threshold; recall_at_10 dropped 37.57% > 1% threshold; recall_at_100 dropped 32.65% > 1% threshold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1432 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-12-06T13:34:06.029309+00:00",
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "numpy": "2.5.5",
+    "track": "vector_search",
+    "dataset": "glove-200-angular",
+    "metric": "cosine",
+    "n_points": 50000,
+    "dim": 200,
+    "n_queries": 500,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "ks": [
+      1,
+      10,
+      100
+    ],
+    "harness": "turboquant-eval vector_search bench.py"
+  },
+  "rows": [
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "full_precision",
+        "bit_width": null,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "full_precision",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "full_precision | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.0,
+        "index_time_s": 0.0,
+        "query_time_s": 0.48144490004051477,
+        "qps": 1038.5404434815362,
+        "bytes_per_vector": 800.0,
+        "compression_ratio": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_100": 1.0
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "full_precision",
+        "bit_width": null,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "full_precision",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "full_precision | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.0,
+        "index_time_s": 0.0,
+        "query_time_s": 0.33828689996153116,
+        "qps": 1478.035360094814,
+        "bytes_per_vector": 800.0,
+        "compression_ratio": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_100": 1.0
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "full_precision",
+        "bit_width": null,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "full_precision",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "full_precision | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.0,
+        "index_time_s": 0.0,
+        "query_time_s": 0.4264975000405684,
+        "qps": 1172.3398143070945,
+        "bytes_per_vector": 800.0,
+        "compression_ratio": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_10": 1.0,
+        "recall_at_100": 1.0
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "sq8",
+        "bit_width": 8.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "sq8",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "sq8 | b=8 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.07430390000808984,
+        "index_time_s": 0.07430390000808984,
+        "query_time_s": 0.30752939998637885,
+        "qps": 1625.86081207893,
+        "bytes_per_vector": 200.0,
+        "compression_ratio": 4.0,
+        "recall_at_1": 0.968,
+        "recall_at_10": 0.9844,
+        "recall_at_100": 0.98844
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "sq8",
+        "bit_width": 8.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "sq8",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "sq8 | b=8 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.05518240004312247,
+        "index_time_s": 0.05518240004312247,
+        "query_time_s": 0.29716399998869747,
+        "qps": 1682.572586245364,
+        "bytes_per_vector": 200.0,
+        "compression_ratio": 4.0,
+        "recall_at_1": 0.968,
+        "recall_at_10": 0.9844,
+        "recall_at_100": 0.98844
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "sq8",
+        "bit_width": 8.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "sq8",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "sq8 | b=8 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.05542540003079921,
+        "index_time_s": 0.05542540003079921,
+        "query_time_s": 0.26378480007406324,
+        "qps": 1895.4845004701342,
+        "bytes_per_vector": 200.0,
+        "compression_ratio": 4.0,
+        "recall_at_1": 0.968,
+        "recall_at_10": 0.9844,
+        "recall_at_100": 0.98844
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "bq",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "bq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "bq | b=1 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.14787999994587153,
+        "index_time_s": 0.14787999994587153,
+        "query_time_s": 0.5385615000268444,
+        "qps": 928.3990778677601,
+        "bytes_per_vector": 29.0,
+        "compression_ratio": 27.586206896551722,
+        "recall_at_1": 0.248,
+        "recall_at_10": 0.345,
+        "recall_at_100": 0.39106
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "bq",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "bq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "bq | b=1 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.1407532999292016,
+        "index_time_s": 0.1407532999292016,
+        "query_time_s": 0.573185299988836,
+        "qps": 872.3182538172882,
+        "bytes_per_vector": 29.0,
+        "compression_ratio": 27.586206896551722,
+        "recall_at_1": 0.248,
+        "recall_at_10": 0.345,
+        "recall_at_100": 0.39106
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "bq",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "bq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "bq | b=1 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.1542213000357151,
+        "index_time_s": 0.1542213000357151,
+        "query_time_s": 0.5190850000362843,
+        "qps": 963.2333817487497,
+        "bytes_per_vector": 29.0,
+        "compression_ratio": 27.586206896551722,
+        "recall_at_1": 0.248,
+        "recall_at_10": 0.345,
+        "recall_at_100": 0.39106
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b1 | b=1 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.35572180000599474,
+        "index_time_s": 0.35572180000599474,
+        "query_time_s": 0.6867614999646321,
+        "qps": 728.0547905288078,
+        "bytes_per_vector": 33.0,
+        "compression_ratio": 24.242424242424242,
+        "recall_at_1": 0.136,
+        "recall_at_10": 0.19,
+        "recall_at_100": 0.23166
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b1 | b=1 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.26338829996529967,
+        "index_time_s": 0.26338829996529967,
+        "query_time_s": 0.6482099000131711,
+        "qps": 771.3550811085119,
+        "bytes_per_vector": 33.0,
+        "compression_ratio": 24.242424242424242,
+        "recall_at_1": 0.168,
+        "recall_at_10": 0.1852,
+        "recall_at_100": 0.22652
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b1 | b=1 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.2672687000595033,
+        "index_time_s": 0.2672687000595033,
+        "query_time_s": 0.6815949999727309,
+        "qps": 733.5734564074031,
+        "bytes_per_vector": 33.0,
+        "compression_ratio": 24.242424242424242,
+        "recall_at_1": 0.172,
+        "recall_at_10": 0.193,
+        "recall_at_100": 0.2312
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b1 | b=1 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 20.390425899997354,
+        "index_time_s": 20.390425899997354,
+        "query_time_s": 3.2023547999560833,
+        "qps": 156.13510408242612,
+        "bytes_per_vector": 25.0,
+        "compression_ratio": 32.0,
+        "recall_at_1": 0.286,
+        "recall_at_10": 0.3936,
+        "recall_at_100": 0.4616
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b1 | b=1 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 19.854867600020953,
+        "index_time_s": 19.854867600020953,
+        "query_time_s": 3.323312500026077,
+        "qps": 150.4522972173326,
+        "bytes_per_vector": 25.0,
+        "compression_ratio": 32.0,
+        "recall_at_1": 0.3,
+        "recall_at_10": 0.3836,
+        "recall_at_100": 0.45718
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b1",
+        "bit_width": 1.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b1 | b=1 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 19.469488500035368,
+        "index_time_s": 19.469488500035368,
+        "query_time_s": 2.943602400016971,
+        "qps": 169.85989683834927,
+        "bytes_per_vector": 25.0,
+        "compression_ratio": 32.0,
+        "recall_at_1": 0.314,
+        "recall_at_10": 0.3854,
+        "recall_at_100": 0.45562
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b2 | b=2 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.5675273999804631,
+        "index_time_s": 0.5675273999804631,
+        "query_time_s": 0.9614884000038728,
+        "qps": 520.027074687522,
+        "bytes_per_vector": 58.0,
+        "compression_ratio": 13.793103448275861,
+        "recall_at_1": 0.306,
+        "recall_at_10": 0.3592,
+        "recall_at_100": 0.40964
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b2 | b=2 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.6196134999627247,
+        "index_time_s": 0.6196134999627247,
+        "query_time_s": 0.7413860999513417,
+        "qps": 674.4124283323032,
+        "bytes_per_vector": 58.0,
+        "compression_ratio": 13.793103448275861,
+        "recall_at_1": 0.284,
+        "recall_at_10": 0.3548,
+        "recall_at_100": 0.40164
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b2 | b=2 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.6519797000801191,
+        "index_time_s": 0.6519797000801191,
+        "query_time_s": 0.7356891999952495,
+        "qps": 679.6348240578068,
+        "bytes_per_vector": 58.0,
+        "compression_ratio": 13.793103448275861,
+        "recall_at_1": 0.292,
+        "recall_at_10": 0.3432,
+        "recall_at_100": 0.40452
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b2 | b=2 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 37.25376280001365,
+        "index_time_s": 37.25376280001365,
+        "query_time_s": 5.674575599958189,
+        "qps": 88.11231627677743,
+        "bytes_per_vector": 50.0,
+        "compression_ratio": 16.0,
+        "recall_at_1": 0.568,
+        "recall_at_10": 0.6428,
+        "recall_at_100": 0.69486
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b2 | b=2 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 37.00157959992066,
+        "index_time_s": 37.00157959992066,
+        "query_time_s": 5.721255099982955,
+        "qps": 87.39341128164162,
+        "bytes_per_vector": 50.0,
+        "compression_ratio": 16.0,
+        "recall_at_1": 0.576,
+        "recall_at_10": 0.6416,
+        "recall_at_100": 0.69612
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b2",
+        "bit_width": 2.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b2 | b=2 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 37.43079079990275,
+        "index_time_s": 37.43079079990275,
+        "query_time_s": 5.7144288999261335,
+        "qps": 87.497807524819,
+        "bytes_per_vector": 50.0,
+        "compression_ratio": 16.0,
+        "recall_at_1": 0.558,
+        "recall_at_10": 0.645,
+        "recall_at_100": 0.69618
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b3 | b=3 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.5903583000181243,
+        "index_time_s": 0.5903583000181243,
+        "query_time_s": 0.8262449000030756,
+        "qps": 605.1474568837143,
+        "bytes_per_vector": 83.0,
+        "compression_ratio": 9.63855421686747,
+        "recall_at_1": 0.488,
+        "recall_at_10": 0.5404,
+        "recall_at_100": 0.60356
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b3 | b=3 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.6626213999697939,
+        "index_time_s": 0.6626213999697939,
+        "query_time_s": 0.8553991999942809,
+        "qps": 584.5224077873149,
+        "bytes_per_vector": 83.0,
+        "compression_ratio": 9.63855421686747,
+        "recall_at_1": 0.502,
+        "recall_at_10": 0.5522,
+        "recall_at_100": 0.6036
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b3 | b=3 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.690715300035663,
+        "index_time_s": 0.690715300035663,
+        "query_time_s": 0.9339661999838427,
+        "qps": 535.3512793167995,
+        "bytes_per_vector": 83.0,
+        "compression_ratio": 9.63855421686747,
+        "recall_at_1": 0.476,
+        "recall_at_10": 0.5516,
+        "recall_at_100": 0.60364
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b3 | b=3 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 54.0206033999566,
+        "index_time_s": 54.0206033999566,
+        "query_time_s": 7.98013689997606,
+        "qps": 62.65556672361097,
+        "bytes_per_vector": 75.0,
+        "compression_ratio": 10.666666666666666,
+        "recall_at_1": 0.714,
+        "recall_at_10": 0.7814,
+        "recall_at_100": 0.81824
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b3 | b=3 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 51.08613539999351,
+        "index_time_s": 51.08613539999351,
+        "query_time_s": 7.94457070005592,
+        "qps": 62.93606273734598,
+        "bytes_per_vector": 75.0,
+        "compression_ratio": 10.666666666666666,
+        "recall_at_1": 0.708,
+        "recall_at_10": 0.7826,
+        "recall_at_100": 0.81906
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b3",
+        "bit_width": 3.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b3 | b=3 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 65.94466559996363,
+        "index_time_s": 65.94466559996363,
+        "query_time_s": 18.224849399994127,
+        "qps": 27.435068955914726,
+        "bytes_per_vector": 75.0,
+        "compression_ratio": 10.666666666666666,
+        "recall_at_1": 0.734,
+        "recall_at_10": 0.7858,
+        "recall_at_100": 0.8208
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b4 | b=4 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 0.7503208999987692,
+        "index_time_s": 0.7503208999987692,
+        "query_time_s": 1.102175800013356,
+        "qps": 453.64813852195005,
+        "bytes_per_vector": 108.0,
+        "compression_ratio": 7.407407407407407,
+        "recall_at_1": 0.646,
+        "recall_at_10": 0.7318,
+        "recall_at_100": 0.7688
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b4 | b=4 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 0.8872835000511259,
+        "index_time_s": 0.8872835000511259,
+        "query_time_s": 1.4624049999983981,
+        "qps": 341.90255093530703,
+        "bytes_per_vector": 108.0,
+        "compression_ratio": 7.407407407407407,
+        "recall_at_1": 0.656,
+        "recall_at_10": 0.7228,
+        "recall_at_100": 0.7687
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b4 | b=4 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 0.8574741000775248,
+        "index_time_s": 0.8574741000775248,
+        "query_time_s": 1.2212182999355718,
+        "qps": 409.4272088998164,
+        "bytes_per_vector": 108.0,
+        "compression_ratio": 7.407407407407407,
+        "recall_at_1": 0.664,
+        "recall_at_10": 0.7188,
+        "recall_at_100": 0.76806
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b4 | b=4 | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 85.83933220000472,
+        "index_time_s": 85.83933220000472,
+        "query_time_s": 17.172578600002453,
+        "qps": 29.116186429912663,
+        "bytes_per_vector": 100.0,
+        "compression_ratio": 8.0,
+        "recall_at_1": 0.824,
+        "recall_at_10": 0.8786,
+        "recall_at_100": 0.91004
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b4 | b=4 | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 72.79661920003127,
+        "index_time_s": 72.79661920003127,
+        "query_time_s": 16.887151599978097,
+        "qps": 29.608308839996944,
+        "bytes_per_vector": 100.0,
+        "compression_ratio": 8.0,
+        "recall_at_1": 0.858,
+        "recall_at_10": 0.8884,
+        "recall_at_100": 0.90872
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "pq_b4",
+        "bit_width": 4.0,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": null,
+        "outlier_bit_width": null,
+        "regular_bit_width": null,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "pq",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "pq_b4 | b=4 | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 73.52632249996532,
+        "index_time_s": 73.52632249996532,
+        "query_time_s": 16.996314199990593,
+        "qps": 29.418142905376317,
+        "bytes_per_vector": 100.0,
+        "compression_ratio": 8.0,
+        "recall_at_1": 0.85,
+        "recall_at_10": 0.8844,
+        "recall_at_100": 0.90926
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2.5_split",
+        "bit_width": 2.5,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 4,
+        "regular_bit_width": 2,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b2.5_split | b=2.5 | out=0.25@4b/2b | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 1.2206628000130877,
+        "index_time_s": 1.2206628000130877,
+        "query_time_s": 0.34894620010163635,
+        "qps": 1432.8856421258256,
+        "bytes_per_vector": 70.5,
+        "compression_ratio": 11.347517730496454,
+        "recall_at_1": 0.338,
+        "recall_at_10": 0.4328,
+        "recall_at_100": 0.48726
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2.5_split",
+        "bit_width": 2.5,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 4,
+        "regular_bit_width": 2,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b2.5_split | b=2.5 | out=0.25@4b/2b | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 1.1958198000211269,
+        "index_time_s": 1.1958198000211269,
+        "query_time_s": 0.39403950003907084,
+        "qps": 1268.908319979146,
+        "bytes_per_vector": 70.5,
+        "compression_ratio": 11.347517730496454,
+        "recall_at_1": 0.356,
+        "recall_at_10": 0.4346,
+        "recall_at_100": 0.48154
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b2.5_split",
+        "bit_width": 2.5,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 4,
+        "regular_bit_width": 2,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b2.5_split | b=2.5 | out=0.25@4b/2b | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 1.1996761999325827,
+        "index_time_s": 1.1996761999325827,
+        "query_time_s": 0.28378920000977814,
+        "qps": 1761.8711352749583,
+        "bytes_per_vector": 70.5,
+        "compression_ratio": 11.347517730496454,
+        "recall_at_1": 0.338,
+        "recall_at_10": 0.4222,
+        "recall_at_100": 0.48632
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3.5_split",
+        "bit_width": 3.5,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 5,
+        "regular_bit_width": 3,
+        "seed": 0,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b3.5_split | b=3.5 | out=0.25@5b/3b | dataset=glove-200-angular | n=50000 | seed=0",
+      "metrics": {
+        "indexing_time_s": 1.1873254999518394,
+        "index_time_s": 1.1873254999518394,
+        "query_time_s": 0.3525742000201717,
+        "qps": 1418.1412025366396,
+        "bytes_per_vector": 95.5,
+        "compression_ratio": 8.37696335078534,
+        "recall_at_1": 0.544,
+        "recall_at_10": 0.6208,
+        "recall_at_100": 0.67516
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3.5_split",
+        "bit_width": 3.5,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 5,
+        "regular_bit_width": 3,
+        "seed": 1,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b3.5_split | b=3.5 | out=0.25@5b/3b | dataset=glove-200-angular | n=50000 | seed=1",
+      "metrics": {
+        "indexing_time_s": 1.2529008999699727,
+        "index_time_s": 1.2529008999699727,
+        "query_time_s": 0.31492639996577054,
+        "qps": 1587.6725484251087,
+        "bytes_per_vector": 95.5,
+        "compression_ratio": 8.37696335078534,
+        "recall_at_1": 0.544,
+        "recall_at_10": 0.6284,
+        "recall_at_100": 0.66796
+      }
+    },
+    {
+      "config": {
+        "track": "vector_search",
+        "method": "turboquant_b3.5_split",
+        "bit_width": 3.5,
+        "dataset": "glove-200-angular",
+        "model": null,
+        "outlier_fraction": 0.25,
+        "outlier_bit_width": 5,
+        "regular_bit_width": 3,
+        "seed": 2,
+        "n_points": 50000,
+        "n_queries": 500,
+        "extra": {
+          "kind": "turboquant_split",
+          "metric": "cosine",
+          "ks": [
+            1,
+            10,
+            100
+          ]
+        }
+      },
+      "label": "turboquant_b3.5_split | b=3.5 | out=0.25@5b/3b | dataset=glove-200-angular | n=50000 | seed=2",
+      "metrics": {
+        "indexing_time_s": 1.22559479996562,
+        "index_time_s": 1.22559479996562,
+        "query_time_s": 0.33932170004118234,
+        "qps": 1473.527923322666,
+        "bytes_per_vector": 95.5,
+        "compression_ratio": 8.37696335078534,
+        "recall_at_1": 0.578,
+        "recall_at_10": 0.6236,
+        "recall_at_100": 0.6773
+      }
+    }
+  ]
+}

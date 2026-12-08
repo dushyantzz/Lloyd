@@ -10,3 +10,7 @@ benchmarks/figure_reproduction.png
 .venv/
 venv/
 *.npy
+*.npz
+
+# Downloaded benchmark datasets (1.5+ GB; re-fetch via datasets.py loaders)
+evaluation/vector_search/data/

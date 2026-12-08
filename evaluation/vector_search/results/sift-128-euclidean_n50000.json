@@ -1,0 +1,1463 @@
+{
+ "meta": {
+  "timestamp_utc": "2026-12-06T13:46:17.835194+00:00",
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "numpy": "2.5.5",
+  "track": "vector_search",
+  "dataset": "sift-128-euclidean",
+  "metric": "euclidean",
+  "n_points": 50000,
+  "dim": 128,
+  "n_queries": 500,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "ks": [
+   1,
+   10,
+   100
+  ],
+  "harness": "turboquant-eval vector_search bench.py",
+  "repairs": {
+   "methods": [
+    "pq_b3",
+    "pq_b4"
+   ],
+   "reason": "machine sleep mid-run corrupted fit/qps; re-measured through the identical bench.evaluate_method path on the identical subset"
+  }
+ },
+ "rows": [
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "full_precision",
+    "bit_width": null,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "full_precision",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "full_precision | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.0,
+    "index_time_s": 0.0,
+    "query_time_s": 0.21534130000509322,
+    "qps": 2321.895521147936,
+    "bytes_per_vector": 512.0,
+    "compression_ratio": 1.0,
+    "recall_at_1": 1.0,
+    "recall_at_10": 1.0,
+    "recall_at_100": 1.0
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "full_precision",
+    "bit_width": null,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "full_precision",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "full_precision | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.0,
+    "index_time_s": 0.0,
+    "query_time_s": 0.2208093999652192,
+    "qps": 2264.3963530481833,
+    "bytes_per_vector": 512.0,
+    "compression_ratio": 1.0,
+    "recall_at_1": 1.0,
+    "recall_at_10": 1.0,
+    "recall_at_100": 1.0
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "full_precision",
+    "bit_width": null,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "full_precision",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "full_precision | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.0,
+    "index_time_s": 0.0,
+    "query_time_s": 0.2451390998903662,
+    "qps": 2039.6583010364952,
+    "bytes_per_vector": 512.0,
+    "compression_ratio": 1.0,
+    "recall_at_1": 1.0,
+    "recall_at_10": 1.0,
+    "recall_at_100": 1.0
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "sq8",
+    "bit_width": 8.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "sq8",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "sq8 | b=8 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.0395570999244228,
+    "index_time_s": 0.0395570999244228,
+    "query_time_s": 0.25146080006379634,
+    "qps": 1988.3814887773701,
+    "bytes_per_vector": 128.0,
+    "compression_ratio": 4.0,
+    "recall_at_1": 0.994,
+    "recall_at_10": 0.9922,
+    "recall_at_100": 0.99446
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "sq8",
+    "bit_width": 8.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "sq8",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "sq8 | b=8 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.0347607999574393,
+    "index_time_s": 0.0347607999574393,
+    "query_time_s": 0.26019560010172427,
+    "qps": 1921.6312643431459,
+    "bytes_per_vector": 128.0,
+    "compression_ratio": 4.0,
+    "recall_at_1": 0.994,
+    "recall_at_10": 0.9922,
+    "recall_at_100": 0.99446
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "sq8",
+    "bit_width": 8.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "sq8",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "sq8 | b=8 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.039071000064723194,
+    "index_time_s": 0.039071000064723194,
+    "query_time_s": 0.2570228000404313,
+    "qps": 1945.3527077027672,
+    "bytes_per_vector": 128.0,
+    "compression_ratio": 4.0,
+    "recall_at_1": 0.994,
+    "recall_at_10": 0.9922,
+    "recall_at_100": 0.99446
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "bq",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "bq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "bq | b=1 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.07078900001943111,
+    "index_time_s": 0.07078900001943111,
+    "query_time_s": 0.28416160005144775,
+    "qps": 1759.562164308881,
+    "bytes_per_vector": 20.0,
+    "compression_ratio": 25.6,
+    "recall_at_1": 0.0,
+    "recall_at_10": 0.0006,
+    "recall_at_100": 0.00812
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "bq",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "bq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "bq | b=1 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.06329249998088926,
+    "index_time_s": 0.06329249998088926,
+    "query_time_s": 0.2994001000188291,
+    "qps": 1670.0061221374183,
+    "bytes_per_vector": 20.0,
+    "compression_ratio": 25.6,
+    "recall_at_1": 0.0,
+    "recall_at_10": 0.0006,
+    "recall_at_100": 0.00812
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "bq",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "bq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "bq | b=1 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.0758796000154689,
+    "index_time_s": 0.0758796000154689,
+    "query_time_s": 0.2905533000594005,
+    "qps": 1720.854658672885,
+    "bytes_per_vector": 20.0,
+    "compression_ratio": 25.6,
+    "recall_at_1": 0.0,
+    "recall_at_10": 0.0006,
+    "recall_at_100": 0.00812
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b1",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b1 | b=1 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.19327799999155104,
+    "index_time_s": 0.19327799999155104,
+    "query_time_s": 0.8822076000506058,
+    "qps": 566.7600233452065,
+    "bytes_per_vector": 20.0,
+    "compression_ratio": 25.6,
+    "recall_at_1": 0.254,
+    "recall_at_10": 0.2926,
+    "recall_at_100": 0.40778
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b1",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b1 | b=1 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.19845050002913922,
+    "index_time_s": 0.19845050002913922,
+    "query_time_s": 1.0038065999979153,
+    "qps": 498.1039176281949,
+    "bytes_per_vector": 20.0,
+    "compression_ratio": 25.6,
+    "recall_at_1": 0.236,
+    "recall_at_10": 0.2768,
+    "recall_at_100": 0.3925
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b1",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b1 | b=1 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.18743180006276816,
+    "index_time_s": 0.18743180006276816,
+    "query_time_s": 1.0045530999777839,
+    "qps": 497.7337683902003,
+    "bytes_per_vector": 20.0,
+    "compression_ratio": 25.6,
+    "recall_at_1": 0.232,
+    "recall_at_10": 0.2852,
+    "recall_at_100": 0.40424
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b1",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b1 | b=1 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 13.283471700036898,
+    "index_time_s": 13.283471700036898,
+    "query_time_s": 2.993568499921821,
+    "qps": 167.02473987585645,
+    "bytes_per_vector": 16.0,
+    "compression_ratio": 32.0,
+    "recall_at_1": 0.258,
+    "recall_at_10": 0.3848,
+    "recall_at_100": 0.53374
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b1",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b1 | b=1 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 13.150122400023974,
+    "index_time_s": 13.150122400023974,
+    "query_time_s": 2.756736700073816,
+    "qps": 181.37386859855414,
+    "bytes_per_vector": 16.0,
+    "compression_ratio": 32.0,
+    "recall_at_1": 0.25,
+    "recall_at_10": 0.3776,
+    "recall_at_100": 0.53348
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b1",
+    "bit_width": 1.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b1 | b=1 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 12.602698700036854,
+    "index_time_s": 12.602698700036854,
+    "query_time_s": 2.6202914000023156,
+    "qps": 190.81847156371927,
+    "bytes_per_vector": 16.0,
+    "compression_ratio": 32.0,
+    "recall_at_1": 0.238,
+    "recall_at_10": 0.3724,
+    "recall_at_100": 0.53422
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b2",
+    "bit_width": 2.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b2 | b=2 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.15904659999068826,
+    "index_time_s": 0.15904659999068826,
+    "query_time_s": 0.7396739999530837,
+    "qps": 675.9734694361491,
+    "bytes_per_vector": 36.0,
+    "compression_ratio": 14.222222222222221,
+    "recall_at_1": 0.456,
+    "recall_at_10": 0.5338,
+    "recall_at_100": 0.645
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b2",
+    "bit_width": 2.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b2 | b=2 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.17410519998520613,
+    "index_time_s": 0.17410519998520613,
+    "query_time_s": 0.6285782000049949,
+    "qps": 795.4459763256614,
+    "bytes_per_vector": 36.0,
+    "compression_ratio": 14.222222222222221,
+    "recall_at_1": 0.41,
+    "recall_at_10": 0.5358,
+    "recall_at_100": 0.6416
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b2",
+    "bit_width": 2.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b2 | b=2 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.1614691000431776,
+    "index_time_s": 0.1614691000431776,
+    "query_time_s": 0.714789199992083,
+    "qps": 699.5069315618339,
+    "bytes_per_vector": 36.0,
+    "compression_ratio": 14.222222222222221,
+    "recall_at_1": 0.448,
+    "recall_at_10": 0.5468,
+    "recall_at_100": 0.6423
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b2",
+    "bit_width": 2.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b2 | b=2 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 25.34579150006175,
+    "index_time_s": 25.34579150006175,
+    "query_time_s": 5.304409799980931,
+    "qps": 94.26119377160443,
+    "bytes_per_vector": 32.0,
+    "compression_ratio": 16.0,
+    "recall_at_1": 0.416,
+    "recall_at_10": 0.57,
+    "recall_at_100": 0.69328
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b2",
+    "bit_width": 2.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b2 | b=2 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 25.09020670002792,
+    "index_time_s": 25.09020670002792,
+    "query_time_s": 5.10404450003989,
+    "qps": 97.96152835189667,
+    "bytes_per_vector": 32.0,
+    "compression_ratio": 16.0,
+    "recall_at_1": 0.436,
+    "recall_at_10": 0.5678,
+    "recall_at_100": 0.68996
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b2",
+    "bit_width": 2.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b2 | b=2 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 24.80624289996922,
+    "index_time_s": 24.80624289996922,
+    "query_time_s": 5.450300200027414,
+    "qps": 91.73806609725554,
+    "bytes_per_vector": 32.0,
+    "compression_ratio": 16.0,
+    "recall_at_1": 0.442,
+    "recall_at_10": 0.567,
+    "recall_at_100": 0.69742
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b3",
+    "bit_width": 3.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b3 | b=3 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.2135534998960793,
+    "index_time_s": 0.2135534998960793,
+    "query_time_s": 0.5909643000923097,
+    "qps": 846.074796602602,
+    "bytes_per_vector": 52.0,
+    "compression_ratio": 9.846153846153847,
+    "recall_at_1": 0.642,
+    "recall_at_10": 0.714,
+    "recall_at_100": 0.79678
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b3",
+    "bit_width": 3.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b3 | b=3 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.20580019999761134,
+    "index_time_s": 0.20580019999761134,
+    "query_time_s": 0.7270381000125781,
+    "qps": 687.7218676591361,
+    "bytes_per_vector": 52.0,
+    "compression_ratio": 9.846153846153847,
+    "recall_at_1": 0.634,
+    "recall_at_10": 0.7316,
+    "recall_at_100": 0.79484
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b3",
+    "bit_width": 3.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b3 | b=3 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.19705119996797293,
+    "index_time_s": 0.19705119996797293,
+    "query_time_s": 0.5866019000532106,
+    "qps": 852.3668265558722,
+    "bytes_per_vector": 52.0,
+    "compression_ratio": 9.846153846153847,
+    "recall_at_1": 0.626,
+    "recall_at_10": 0.7212,
+    "recall_at_100": 0.79234
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b3",
+    "bit_width": 3.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b3 | b=3 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 45.07902760000434,
+    "index_time_s": 45.07902760000434,
+    "query_time_s": 10.193781499983743,
+    "qps": 49.04951121434155,
+    "bytes_per_vector": 48.0,
+    "compression_ratio": 10.666666666666666,
+    "recall_at_1": 0.774,
+    "recall_at_10": 0.838,
+    "recall_at_100": 0.88746
+   },
+   "repaired": {
+    "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 36.9s, qps 64)",
+    "repaired_at_utc": "20261206-225135"
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b3",
+    "bit_width": 3.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b3 | b=3 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 49.86986900004558,
+    "index_time_s": 49.86986900004558,
+    "query_time_s": 10.481294499943033,
+    "qps": 47.70403121510588,
+    "bytes_per_vector": 48.0,
+    "compression_ratio": 10.666666666666666,
+    "recall_at_1": 0.802,
+    "recall_at_10": 0.8444,
+    "recall_at_100": 0.88844
+   },
+   "repaired": {
+    "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 36.6s, qps 61)",
+    "repaired_at_utc": "20261206-225236"
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b3",
+    "bit_width": 3.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b3 | b=3 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 50.33691650000401,
+    "index_time_s": 50.33691650000401,
+    "query_time_s": 16.84483730001375,
+    "qps": 29.68268503249906,
+    "bytes_per_vector": 48.0,
+    "compression_ratio": 10.666666666666666,
+    "recall_at_1": 0.786,
+    "recall_at_10": 0.8424,
+    "recall_at_100": 0.8863
+   },
+   "repaired": {
+    "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 10893.3s, qps 21)",
+    "repaired_at_utc": "20261206-225344"
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b4",
+    "bit_width": 4.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b4 | b=4 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.31712540006265044,
+    "index_time_s": 0.31712540006265044,
+    "query_time_s": 1.7322538000298664,
+    "qps": 288.6413064825601,
+    "bytes_per_vector": 68.0,
+    "compression_ratio": 7.529411764705882,
+    "recall_at_1": 0.818,
+    "recall_at_10": 0.8384,
+    "recall_at_100": 0.88494
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b4",
+    "bit_width": 4.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b4 | b=4 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.29735220002476126,
+    "index_time_s": 0.29735220002476126,
+    "query_time_s": 0.784019700018689,
+    "qps": 637.7390772044137,
+    "bytes_per_vector": 68.0,
+    "compression_ratio": 7.529411764705882,
+    "recall_at_1": 0.798,
+    "recall_at_10": 0.8398,
+    "recall_at_100": 0.88804
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b4",
+    "bit_width": 4.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b4 | b=4 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.28322270000353456,
+    "index_time_s": 0.28322270000353456,
+    "query_time_s": 0.8338778999168426,
+    "qps": 599.608168114135,
+    "bytes_per_vector": 68.0,
+    "compression_ratio": 7.529411764705882,
+    "recall_at_1": 0.786,
+    "recall_at_10": 0.846,
+    "recall_at_100": 0.8855
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b4",
+    "bit_width": 4.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b4 | b=4 | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 113.20136840001214,
+    "index_time_s": 113.20136840001214,
+    "query_time_s": 34.54928810009733,
+    "qps": 14.472078224922715,
+    "bytes_per_vector": 64.0,
+    "compression_ratio": 8.0,
+    "recall_at_1": 0.87,
+    "recall_at_10": 0.8996,
+    "recall_at_100": 0.92884
+   },
+   "repaired": {
+    "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 109.4s, qps 36)",
+    "repaired_at_utc": "20261206-225613"
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b4",
+    "bit_width": 4.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b4 | b=4 | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 121.51886599999852,
+    "index_time_s": 121.51886599999852,
+    "query_time_s": 32.73873340000864,
+    "qps": 15.272429568086713,
+    "bytes_per_vector": 64.0,
+    "compression_ratio": 8.0,
+    "recall_at_1": 0.874,
+    "recall_at_10": 0.8952,
+    "recall_at_100": 0.92774
+   },
+   "repaired": {
+    "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 96.9s, qps 22)",
+    "repaired_at_utc": "20261206-225849"
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "pq_b4",
+    "bit_width": 4.0,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": null,
+    "outlier_bit_width": null,
+    "regular_bit_width": null,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "pq",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "pq_b4 | b=4 | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 118.01747189997695,
+    "index_time_s": 118.01747189997695,
+    "query_time_s": 34.67004819994327,
+    "qps": 14.421670172377153,
+    "bytes_per_vector": 64.0,
+    "compression_ratio": 8.0,
+    "recall_at_1": 0.852,
+    "recall_at_10": 0.902,
+    "recall_at_100": 0.92898
+   },
+   "repaired": {
+    "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 75.2s, qps 19)",
+    "repaired_at_utc": "20261206-230123"
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b2.5_split",
+    "bit_width": 2.5,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": 0.25,
+    "outlier_bit_width": 4,
+    "regular_bit_width": 2,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant_split",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b2.5_split | b=2.5 | out=0.25@4b/2b | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 0.7740407000528648,
+    "index_time_s": 0.7740407000528648,
+    "query_time_s": 1.0390712999505922,
+    "qps": 481.1989321847066,
+    "bytes_per_vector": 48.0,
+    "compression_ratio": 10.666666666666666,
+    "recall_at_1": 0.312,
+    "recall_at_10": 0.4262,
+    "recall_at_100": 0.57008
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b2.5_split",
+    "bit_width": 2.5,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": 0.25,
+    "outlier_bit_width": 4,
+    "regular_bit_width": 2,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant_split",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b2.5_split | b=2.5 | out=0.25@4b/2b | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.6779965999303386,
+    "index_time_s": 0.6779965999303386,
+    "query_time_s": 0.5729135000146925,
+    "qps": 872.7320965332068,
+    "bytes_per_vector": 48.0,
+    "compression_ratio": 10.666666666666666,
+    "recall_at_1": 0.322,
+    "recall_at_10": 0.4218,
+    "recall_at_100": 0.56636
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b2.5_split",
+    "bit_width": 2.5,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": 0.25,
+    "outlier_bit_width": 4,
+    "regular_bit_width": 2,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant_split",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b2.5_split | b=2.5 | out=0.25@4b/2b | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.5824522000038996,
+    "index_time_s": 0.5824522000038996,
+    "query_time_s": 0.4964575000340119,
+    "qps": 1007.1355553410824,
+    "bytes_per_vector": 48.0,
+    "compression_ratio": 10.666666666666666,
+    "recall_at_1": 0.318,
+    "recall_at_10": 0.419,
+    "recall_at_100": 0.56984
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b3.5_split",
+    "bit_width": 3.5,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": 0.25,
+    "outlier_bit_width": 5,
+    "regular_bit_width": 3,
+    "seed": 0,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant_split",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b3.5_split | b=3.5 | out=0.25@5b/3b | dataset=sift-128-euclidean | n=50000 | seed=0",
+   "metrics": {
+    "indexing_time_s": 3.7184133999980986,
+    "index_time_s": 3.7184133999980986,
+    "query_time_s": 1.0508798999944702,
+    "qps": 475.7917626958428,
+    "bytes_per_vector": 64.0,
+    "compression_ratio": 8.0,
+    "recall_at_1": 0.464,
+    "recall_at_10": 0.5862,
+    "recall_at_100": 0.7192
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b3.5_split",
+    "bit_width": 3.5,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": 0.25,
+    "outlier_bit_width": 5,
+    "regular_bit_width": 3,
+    "seed": 1,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant_split",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b3.5_split | b=3.5 | out=0.25@5b/3b | dataset=sift-128-euclidean | n=50000 | seed=1",
+   "metrics": {
+    "indexing_time_s": 0.8499728000024334,
+    "index_time_s": 0.8499728000024334,
+    "query_time_s": 0.4536320000188425,
+    "qps": 1102.215011240899,
+    "bytes_per_vector": 64.0,
+    "compression_ratio": 8.0,
+    "recall_at_1": 0.494,
+    "recall_at_10": 0.597,
+    "recall_at_100": 0.71462
+   }
+  },
+  {
+   "config": {
+    "track": "vector_search",
+    "method": "turboquant_b3.5_split",
+    "bit_width": 3.5,
+    "dataset": "sift-128-euclidean",
+    "model": null,
+    "outlier_fraction": 0.25,
+    "outlier_bit_width": 5,
+    "regular_bit_width": 3,
+    "seed": 2,
+    "n_points": 50000,
+    "n_queries": 500,
+    "extra": {
+     "kind": "turboquant_split",
+     "metric": "euclidean",
+     "ks": [
+      1,
+      10,
+      100
+     ]
+    }
+   },
+   "label": "turboquant_b3.5_split | b=3.5 | out=0.25@5b/3b | dataset=sift-128-euclidean | n=50000 | seed=2",
+   "metrics": {
+    "indexing_time_s": 0.7338690001051873,
+    "index_time_s": 0.7338690001051873,
+    "query_time_s": 0.6355358000146225,
+    "qps": 786.7377415851254,
+    "bytes_per_vector": 64.0,
+    "compression_ratio": 8.0,
+    "recall_at_1": 0.428,
+    "recall_at_10": 0.5784,
+    "recall_at_100": 0.71598
+   }
+  }
+ ]
+}

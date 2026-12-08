@@ -1,0 +1,1245 @@
+[
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "full_precision",
+   "bit_width": null,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "full_precision",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "full_precision",
+  "metrics": {
+   "bytes_per_vector": 512.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    512.0,
+    512.0,
+    512.0
+   ],
+   "compression_ratio": 1.0,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "index_time_s": 0.0,
+   "index_time_s_std": 0.0,
+   "index_time_s_seeds": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "indexing_time_s": 0.0,
+   "indexing_time_s_std": 0.0,
+   "indexing_time_s_seeds": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "qps": 2208.650058410871,
+   "qps_std": 149.14824547543614,
+   "qps_seeds": [
+    2321.895521147936,
+    2264.3963530481833,
+    2039.6583010364952
+   ],
+   "query_time_s": 0.22709659995355955,
+   "query_time_s_std": 0.01586265684778983,
+   "query_time_s_seeds": [
+    0.21534130000509322,
+    0.2208093999652192,
+    0.2451390998903662
+   ],
+   "recall_at_1": 1.0,
+   "recall_at_1_std": 0.0,
+   "recall_at_1_seeds": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "recall_at_10": 1.0,
+   "recall_at_10_std": 0.0,
+   "recall_at_10_seeds": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "recall_at_100": 1.0,
+   "recall_at_100_std": 0.0,
+   "recall_at_100_seeds": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "degradation_flag": "baseline"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "sq8",
+   "bit_width": 8.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "sq8",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "sq8",
+  "metrics": {
+   "bytes_per_vector": 128.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    128.0,
+    128.0,
+    128.0
+   ],
+   "compression_ratio": 4.0,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    4.0,
+    4.0,
+    4.0
+   ],
+   "index_time_s": 0.0377962999821951,
+   "index_time_s_std": 0.002640031925681832,
+   "index_time_s_seeds": [
+    0.0395570999244228,
+    0.0347607999574393,
+    0.039071000064723194
+   ],
+   "indexing_time_s": 0.0377962999821951,
+   "indexing_time_s_std": 0.002640031925681832,
+   "indexing_time_s_seeds": [
+    0.0395570999244228,
+    0.0347607999574393,
+    0.039071000064723194
+   ],
+   "qps": 1951.7884869410943,
+   "qps_std": 33.83729534564176,
+   "qps_seeds": [
+    1988.3814887773701,
+    1921.6312643431459,
+    1945.3527077027672
+   ],
+   "query_time_s": 0.25622640006865066,
+   "query_time_s_std": 0.004421523788462029,
+   "query_time_s_seeds": [
+    0.25146080006379634,
+    0.26019560010172427,
+    0.2570228000404313
+   ],
+   "recall_at_1": 0.9940000000000001,
+   "recall_at_1_std": 1.3597399555105182e-16,
+   "recall_at_1_seeds": [
+    0.994,
+    0.994,
+    0.994
+   ],
+   "recall_at_10": 0.9922,
+   "recall_at_10_std": 0.0,
+   "recall_at_10_seeds": [
+    0.9922,
+    0.9922,
+    0.9922
+   ],
+   "recall_at_100": 0.99446,
+   "recall_at_100_std": 0.0,
+   "recall_at_100_seeds": [
+    0.99446,
+    0.99446,
+    0.99446
+   ],
+   "degradation_flag": "ok"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "bq",
+   "bit_width": 1.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "bq",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "bq",
+  "metrics": {
+   "bytes_per_vector": 20.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "compression_ratio": 25.600000000000005,
+   "compression_ratio_std": 4.351167857633658e-15,
+   "compression_ratio_seeds": [
+    25.6,
+    25.6,
+    25.6
+   ],
+   "index_time_s": 0.06998703333859642,
+   "index_time_s_std": 0.0063317560548401906,
+   "index_time_s_seeds": [
+    0.07078900001943111,
+    0.06329249998088926,
+    0.0758796000154689
+   ],
+   "indexing_time_s": 0.06998703333859642,
+   "indexing_time_s_std": 0.0063317560548401906,
+   "indexing_time_s_seeds": [
+    0.07078900001943111,
+    0.06329249998088926,
+    0.0758796000154689
+   ],
+   "qps": 1716.8076483730613,
+   "qps_std": 44.914974024587366,
+   "qps_seeds": [
+    1759.562164308881,
+    1670.0061221374183,
+    1720.854658672885
+   ],
+   "query_time_s": 0.29137166670989245,
+   "query_time_s_std": 0.007652141092200828,
+   "query_time_s_seeds": [
+    0.28416160005144775,
+    0.2994001000188291,
+    0.2905533000594005
+   ],
+   "recall_at_1": 0.0,
+   "recall_at_1_std": 0.0,
+   "recall_at_1_seeds": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "recall_at_10": 0.0006,
+   "recall_at_10_std": 0.0,
+   "recall_at_10_seeds": [
+    0.0006,
+    0.0006,
+    0.0006
+   ],
+   "recall_at_100": 0.00812,
+   "recall_at_100_std": 0.0,
+   "recall_at_100_seeds": [
+    0.00812,
+    0.00812,
+    0.00812
+   ],
+   "degradation_flag": "recall_at_1 dropped 100.00% > 1% threshold; recall_at_10 dropped 99.94% > 1% threshold; recall_at_100 dropped 99.19% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "turboquant_b1",
+   "bit_width": 1.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "turboquant",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "turboquant_b1",
+  "metrics": {
+   "bytes_per_vector": 20.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "compression_ratio": 25.600000000000005,
+   "compression_ratio_std": 4.351167857633658e-15,
+   "compression_ratio_seeds": [
+    25.6,
+    25.6,
+    25.6
+   ],
+   "index_time_s": 0.1930534333611528,
+   "index_time_s_std": 0.005512781499918413,
+   "index_time_s_seeds": [
+    0.19327799999155104,
+    0.19845050002913922,
+    0.18743180006276816
+   ],
+   "indexing_time_s": 0.1930534333611528,
+   "indexing_time_s_std": 0.005512781499918413,
+   "indexing_time_s_seeds": [
+    0.19327799999155104,
+    0.19845050002913922,
+    0.18743180006276816
+   ],
+   "qps": 520.8659031212005,
+   "qps_std": 39.74590489555157,
+   "qps_seeds": [
+    566.7600233452065,
+    498.1039176281949,
+    497.7337683902003
+   ],
+   "query_time_s": 0.9635224333421016,
+   "query_time_s_std": 0.07042170049404378,
+   "query_time_s_seeds": [
+    0.8822076000506058,
+    1.0038065999979153,
+    1.0045530999777839
+   ],
+   "recall_at_1": 0.24066666666666667,
+   "recall_at_1_std": 0.01171893055416463,
+   "recall_at_1_seeds": [
+    0.254,
+    0.236,
+    0.232
+   ],
+   "recall_at_10": 0.28486666666666666,
+   "recall_at_10_std": 0.007905272502155357,
+   "recall_at_10_seeds": [
+    0.2926,
+    0.2768,
+    0.2852
+   ],
+   "recall_at_100": 0.4015066666666667,
+   "recall_at_100_std": 0.007998308154436974,
+   "recall_at_100_seeds": [
+    0.40778,
+    0.3925,
+    0.40424
+   ],
+   "degradation_flag": "recall_at_1 dropped 75.93% > 1% threshold; recall_at_10 dropped 71.51% > 1% threshold; recall_at_100 dropped 59.85% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "pq_b1",
+   "bit_width": 1.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "pq",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "pq_b1",
+  "metrics": {
+   "bytes_per_vector": 16.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    16.0,
+    16.0,
+    16.0
+   ],
+   "compression_ratio": 32.0,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    32.0,
+    32.0,
+    32.0
+   ],
+   "index_time_s": 13.012097600032575,
+   "index_time_s_std": 0.3607646094640722,
+   "index_time_s_seeds": [
+    13.283471700036898,
+    13.150122400023974,
+    12.602698700036854
+   ],
+   "indexing_time_s": 13.012097600032575,
+   "indexing_time_s_std": 0.3607646094640722,
+   "indexing_time_s_seeds": [
+    13.283471700036898,
+    13.150122400023974,
+    12.602698700036854
+   ],
+   "qps": 179.73902667937662,
+   "qps_std": 11.980815831320788,
+   "qps_seeds": [
+    167.02473987585645,
+    181.37386859855414,
+    190.81847156371927
+   ],
+   "query_time_s": 2.790198866665984,
+   "query_time_s_std": 0.18887492098174558,
+   "query_time_s_seeds": [
+    2.993568499921821,
+    2.756736700073816,
+    2.6202914000023156
+   ],
+   "recall_at_1": 0.24866666666666667,
+   "recall_at_1_std": 0.010066445913694341,
+   "recall_at_1_seeds": [
+    0.258,
+    0.25,
+    0.238
+   ],
+   "recall_at_10": 0.3782666666666667,
+   "recall_at_10_std": 0.0062268236953789795,
+   "recall_at_10_seeds": [
+    0.3848,
+    0.3776,
+    0.3724
+   ],
+   "recall_at_100": 0.5338133333333334,
+   "recall_at_100_std": 0.0003754108860080653,
+   "recall_at_100_seeds": [
+    0.53374,
+    0.53348,
+    0.53422
+   ],
+   "degradation_flag": "recall_at_1 dropped 75.13% > 1% threshold; recall_at_10 dropped 62.17% > 1% threshold; recall_at_100 dropped 46.62% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "turboquant_b2",
+   "bit_width": 2.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "turboquant",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "turboquant_b2",
+  "metrics": {
+   "bytes_per_vector": 36.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    36.0,
+    36.0,
+    36.0
+   ],
+   "compression_ratio": 14.222222222222221,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    14.222222222222221,
+    14.222222222222221,
+    14.222222222222221
+   ],
+   "index_time_s": 0.16487363333969066,
+   "index_time_s_std": 0.008086006039697405,
+   "index_time_s_seeds": [
+    0.15904659999068826,
+    0.17410519998520613,
+    0.1614691000431776
+   ],
+   "indexing_time_s": 0.16487363333969066,
+   "indexing_time_s_std": 0.008086006039697405,
+   "indexing_time_s_seeds": [
+    0.15904659999068826,
+    0.17410519998520613,
+    0.1614691000431776
+   ],
+   "qps": 723.6421257745482,
+   "qps_std": 63.28744484793342,
+   "qps_seeds": [
+    675.9734694361491,
+    795.4459763256614,
+    699.5069315618339
+   ],
+   "query_time_s": 0.6943471333167205,
+   "query_time_s_std": 0.05830075264519676,
+   "query_time_s_seeds": [
+    0.7396739999530837,
+    0.6285782000049949,
+    0.714789199992083
+   ],
+   "recall_at_1": 0.438,
+   "recall_at_1_std": 0.024576411454889036,
+   "recall_at_1_seeds": [
+    0.456,
+    0.41,
+    0.448
+   ],
+   "recall_at_10": 0.5388000000000001,
+   "recall_at_10_std": 0.006999999999999943,
+   "recall_at_10_seeds": [
+    0.5338,
+    0.5358,
+    0.5468
+   ],
+   "recall_at_100": 0.6429666666666667,
+   "recall_at_100_std": 0.001795364401266064,
+   "recall_at_100_seeds": [
+    0.645,
+    0.6416,
+    0.6423
+   ],
+   "degradation_flag": "recall_at_1 dropped 56.20% > 1% threshold; recall_at_10 dropped 46.12% > 1% threshold; recall_at_100 dropped 35.70% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "pq_b2",
+   "bit_width": 2.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "pq",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "pq_b2",
+  "metrics": {
+   "bytes_per_vector": 32.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    32.0,
+    32.0,
+    32.0
+   ],
+   "compression_ratio": 16.0,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    16.0,
+    16.0,
+    16.0
+   ],
+   "index_time_s": 25.080747033352964,
+   "index_time_s_std": 0.2698986604925138,
+   "index_time_s_seeds": [
+    25.34579150006175,
+    25.09020670002792,
+    24.80624289996922
+   ],
+   "indexing_time_s": 25.080747033352964,
+   "indexing_time_s_std": 0.2698986604925138,
+   "indexing_time_s_seeds": [
+    25.34579150006175,
+    25.09020670002792,
+    24.80624289996922
+   ],
+   "qps": 94.65359607358555,
+   "qps_std": 3.1302324647996658,
+   "qps_seeds": [
+    94.26119377160443,
+    97.96152835189667,
+    91.73806609725554
+   ],
+   "query_time_s": 5.286251500016078,
+   "query_time_s_std": 0.17384057448326787,
+   "query_time_s_seeds": [
+    5.304409799980931,
+    5.10404450003989,
+    5.450300200027414
+   ],
+   "recall_at_1": 0.43133333333333335,
+   "recall_at_1_std": 0.013613718571108104,
+   "recall_at_1_seeds": [
+    0.416,
+    0.436,
+    0.442
+   ],
+   "recall_at_10": 0.5682666666666666,
+   "recall_at_10_std": 0.0015534906930308038,
+   "recall_at_10_seeds": [
+    0.57,
+    0.5678,
+    0.567
+   ],
+   "recall_at_100": 0.6935533333333334,
+   "recall_at_100_std": 0.0037375036231866617,
+   "recall_at_100_seeds": [
+    0.69328,
+    0.68996,
+    0.69742
+   ],
+   "degradation_flag": "recall_at_1 dropped 56.87% > 1% threshold; recall_at_10 dropped 43.17% > 1% threshold; recall_at_100 dropped 30.64% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "turboquant_b3",
+   "bit_width": 3.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "turboquant",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "turboquant_b3",
+  "metrics": {
+   "bytes_per_vector": 52.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    52.0,
+    52.0,
+    52.0
+   ],
+   "compression_ratio": 9.846153846153847,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    9.846153846153847,
+    9.846153846153847,
+    9.846153846153847
+   ],
+   "index_time_s": 0.20546829995388785,
+   "index_time_s_std": 0.008256154913672743,
+   "index_time_s_seeds": [
+    0.2135534998960793,
+    0.20580019999761134,
+    0.19705119996797293
+   ],
+   "indexing_time_s": 0.20546829995388785,
+   "indexing_time_s_std": 0.008256154913672743,
+   "indexing_time_s_seeds": [
+    0.2135534998960793,
+    0.20580019999761134,
+    0.19705119996797293
+   ],
+   "qps": 795.3878302725367,
+   "qps_std": 93.29451773462281,
+   "qps_seeds": [
+    846.074796602602,
+    687.7218676591361,
+    852.3668265558722
+   ],
+   "query_time_s": 0.6348681000526994,
+   "query_time_s_std": 0.07985135755250691,
+   "query_time_s_seeds": [
+    0.5909643000923097,
+    0.7270381000125781,
+    0.5866019000532106
+   ],
+   "recall_at_1": 0.634,
+   "recall_at_1_std": 0.008000000000000007,
+   "recall_at_1_seeds": [
+    0.642,
+    0.634,
+    0.626
+   ],
+   "recall_at_10": 0.7222666666666666,
+   "recall_at_10_std": 0.008848352012286464,
+   "recall_at_10_seeds": [
+    0.714,
+    0.7316,
+    0.7212
+   ],
+   "recall_at_100": 0.7946533333333333,
+   "recall_at_100_std": 0.002225878103880202,
+   "recall_at_100_seeds": [
+    0.79678,
+    0.79484,
+    0.79234
+   ],
+   "degradation_flag": "recall_at_1 dropped 36.60% > 1% threshold; recall_at_10 dropped 27.77% > 1% threshold; recall_at_100 dropped 20.53% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "pq_b3",
+   "bit_width": 3.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "pq",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "pq_b3",
+  "metrics": {
+   "bytes_per_vector": 48.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    48.0,
+    48.0,
+    48.0
+   ],
+   "compression_ratio": 10.666666666666666,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    10.666666666666666,
+    10.666666666666666,
+    10.666666666666666
+   ],
+   "index_time_s": 48.428604366684645,
+   "index_time_s_std": 2.910203039088118,
+   "index_time_s_seeds": [
+    45.07902760000434,
+    49.86986900004558,
+    50.33691650000401
+   ],
+   "indexing_time_s": 48.428604366684645,
+   "indexing_time_s_std": 2.910203039088118,
+   "indexing_time_s_seeds": [
+    45.07902760000434,
+    49.86986900004558,
+    50.33691650000401
+   ],
+   "qps": 42.145409153982165,
+   "qps_std": 10.813981621180673,
+   "qps_seeds": [
+    49.04951121434155,
+    47.70403121510588,
+    29.68268503249906
+   ],
+   "query_time_s": 12.506637766646842,
+   "query_time_s_std": 3.7597403267732528,
+   "query_time_s_seeds": [
+    10.193781499983743,
+    10.481294499943033,
+    16.84483730001375
+   ],
+   "recall_at_1": 0.7873333333333333,
+   "recall_at_1_std": 0.014047538337136997,
+   "recall_at_1_seeds": [
+    0.774,
+    0.802,
+    0.786
+   ],
+   "recall_at_10": 0.8416,
+   "recall_at_10_std": 0.0032741411087490197,
+   "recall_at_10_seeds": [
+    0.838,
+    0.8444,
+    0.8424
+   ],
+   "recall_at_100": 0.8874,
+   "recall_at_100_std": 0.0010712609392673827,
+   "recall_at_100_seeds": [
+    0.88746,
+    0.88844,
+    0.8863
+   ],
+   "degradation_flag": "recall_at_1 dropped 21.27% > 1% threshold; recall_at_10 dropped 15.84% > 1% threshold; recall_at_100 dropped 11.26% > 1% threshold"
+  },
+  "repaired": {
+   "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 36.9s, qps 64)",
+   "repaired_at_utc": "20261206-225135"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "turboquant_b4",
+   "bit_width": 4.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "turboquant",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "turboquant_b4",
+  "metrics": {
+   "bytes_per_vector": 68.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    68.0,
+    68.0,
+    68.0
+   ],
+   "compression_ratio": 7.529411764705881,
+   "compression_ratio_std": 1.0877919644084146e-15,
+   "compression_ratio_seeds": [
+    7.529411764705882,
+    7.529411764705882,
+    7.529411764705882
+   ],
+   "index_time_s": 0.29923343336364877,
+   "index_time_s_std": 0.01702946114770225,
+   "index_time_s_seeds": [
+    0.31712540006265044,
+    0.29735220002476126,
+    0.28322270000353456
+   ],
+   "indexing_time_s": 0.29923343336364877,
+   "indexing_time_s_std": 0.01702946114770225,
+   "indexing_time_s_seeds": [
+    0.31712540006265044,
+    0.29735220002476126,
+    0.28322270000353456
+   ],
+   "qps": 508.6628506003696,
+   "qps_std": 191.49569568009008,
+   "qps_seeds": [
+    288.6413064825601,
+    637.7390772044137,
+    599.608168114135
+   ],
+   "query_time_s": 1.1167171333217993,
+   "query_time_s_std": 0.533652978133571,
+   "query_time_s_seeds": [
+    1.7322538000298664,
+    0.784019700018689,
+    0.8338778999168426
+   ],
+   "recall_at_1": 0.8006666666666667,
+   "recall_at_1_std": 0.016165807537309475,
+   "recall_at_1_seeds": [
+    0.818,
+    0.798,
+    0.786
+   ],
+   "recall_at_10": 0.8414,
+   "recall_at_10_std": 0.004044749683231311,
+   "recall_at_10_seeds": [
+    0.8384,
+    0.8398,
+    0.846
+   ],
+   "recall_at_100": 0.88616,
+   "recall_at_100_std": 0.001652029055434616,
+   "recall_at_100_seeds": [
+    0.88494,
+    0.88804,
+    0.8855
+   ],
+   "degradation_flag": "recall_at_1 dropped 19.93% > 1% threshold; recall_at_10 dropped 15.86% > 1% threshold; recall_at_100 dropped 11.38% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "pq_b4",
+   "bit_width": 4.0,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": null,
+   "outlier_bit_width": null,
+   "regular_bit_width": null,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "pq",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "pq_b4",
+  "metrics": {
+   "bytes_per_vector": 64.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    64.0,
+    64.0,
+    64.0
+   ],
+   "compression_ratio": 8.0,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    8.0,
+    8.0,
+    8.0
+   ],
+   "index_time_s": 117.5792354333292,
+   "index_time_s_std": 4.176030409607876,
+   "index_time_s_seeds": [
+    113.20136840001214,
+    121.51886599999852,
+    118.01747189997695
+   ],
+   "indexing_time_s": 117.5792354333292,
+   "indexing_time_s_std": 4.176030409607876,
+   "indexing_time_s_seeds": [
+    113.20136840001214,
+    121.51886599999852,
+    118.01747189997695
+   ],
+   "qps": 14.722059321795527,
+   "qps_std": 0.4773005331469098,
+   "qps_seeds": [
+    14.472078224922715,
+    15.272429568086713,
+    14.421670172377153
+   ],
+   "query_time_s": 33.98602323334975,
+   "query_time_s_std": 1.0818709242306865,
+   "query_time_s_seeds": [
+    34.54928810009733,
+    32.73873340000864,
+    34.67004819994327
+   ],
+   "recall_at_1": 0.8653333333333334,
+   "recall_at_1_std": 0.01171893055416464,
+   "recall_at_1_seeds": [
+    0.87,
+    0.874,
+    0.852
+   ],
+   "recall_at_10": 0.8989333333333334,
+   "recall_at_10_std": 0.003448671241700692,
+   "recall_at_10_seeds": [
+    0.8996,
+    0.8952,
+    0.902
+   ],
+   "recall_at_100": 0.9285200000000001,
+   "recall_at_100_std": 0.0006791170738539898,
+   "recall_at_100_seeds": [
+    0.92884,
+    0.92774,
+    0.92898
+   ],
+   "degradation_flag": "recall_at_1 dropped 13.47% > 1% threshold; recall_at_10 dropped 10.11% > 1% threshold; recall_at_100 dropped 7.15% > 1% threshold"
+  },
+  "repaired": {
+   "reason": "machine sleep/throttle corrupted the original fit/qps (fit was 109.4s, qps 36)",
+   "repaired_at_utc": "20261206-225613"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "turboquant_b2.5_split",
+   "bit_width": 2.5,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": 0.25,
+   "outlier_bit_width": 4,
+   "regular_bit_width": 2,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "turboquant_split",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "turboquant_b2.5_split",
+  "metrics": {
+   "bytes_per_vector": 48.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    48.0,
+    48.0,
+    48.0
+   ],
+   "compression_ratio": 10.666666666666666,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    10.666666666666666,
+    10.666666666666666,
+    10.666666666666666
+   ],
+   "index_time_s": 0.6781631666623676,
+   "index_time_s_std": 0.09579435863405658,
+   "index_time_s_seeds": [
+    0.7740407000528648,
+    0.6779965999303386,
+    0.5824522000038996
+   ],
+   "indexing_time_s": 0.6781631666623676,
+   "indexing_time_s_std": 0.09579435863405658,
+   "indexing_time_s_seeds": [
+    0.7740407000528648,
+    0.6779965999303386,
+    0.5824522000038996
+   ],
+   "qps": 787.022194686332,
+   "qps_std": 273.24343240091537,
+   "qps_seeds": [
+    481.1989321847066,
+    872.7320965332068,
+    1007.1355553410824
+   ],
+   "query_time_s": 0.7028140999997655,
+   "query_time_s_std": 0.2937057343198105,
+   "query_time_s_seeds": [
+    1.0390712999505922,
+    0.5729135000146925,
+    0.4964575000340119
+   ],
+   "recall_at_1": 0.3173333333333333,
+   "recall_at_1_std": 0.0050332229568471705,
+   "recall_at_1_seeds": [
+    0.312,
+    0.322,
+    0.318
+   ],
+   "recall_at_10": 0.4223333333333333,
+   "recall_at_10_std": 0.003629508690351006,
+   "recall_at_10_seeds": [
+    0.4262,
+    0.4218,
+    0.419
+   ],
+   "recall_at_100": 0.56876,
+   "recall_at_100_std": 0.002081922188747725,
+   "recall_at_100_seeds": [
+    0.57008,
+    0.56636,
+    0.56984
+   ],
+   "degradation_flag": "recall_at_1 dropped 68.27% > 1% threshold; recall_at_10 dropped 57.77% > 1% threshold; recall_at_100 dropped 43.12% > 1% threshold"
+  }
+ },
+ {
+  "config": {
+   "track": "vector_search",
+   "method": "turboquant_b3.5_split",
+   "bit_width": 3.5,
+   "dataset": "sift-128-euclidean",
+   "model": null,
+   "outlier_fraction": 0.25,
+   "outlier_bit_width": 5,
+   "regular_bit_width": 3,
+   "n_points": 50000,
+   "n_queries": 500,
+   "extra": {
+    "kind": "turboquant_split",
+    "metric": "euclidean",
+    "ks": [
+     1,
+     10,
+     100
+    ]
+   },
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "label": "turboquant_b3.5_split",
+  "metrics": {
+   "bytes_per_vector": 64.0,
+   "bytes_per_vector_std": 0.0,
+   "bytes_per_vector_seeds": [
+    64.0,
+    64.0,
+    64.0
+   ],
+   "compression_ratio": 8.0,
+   "compression_ratio_std": 0.0,
+   "compression_ratio_seeds": [
+    8.0,
+    8.0,
+    8.0
+   ],
+   "index_time_s": 1.7674184000352398,
+   "index_time_s_std": 1.6906082161452136,
+   "index_time_s_seeds": [
+    3.7184133999980986,
+    0.8499728000024334,
+    0.7338690001051873
+   ],
+   "indexing_time_s": 1.7674184000352398,
+   "indexing_time_s_std": 1.6906082161452136,
+   "indexing_time_s_seeds": [
+    3.7184133999980986,
+    0.8499728000024334,
+    0.7338690001051873
+   ],
+   "qps": 788.2481718406224,
+   "qps_std": 313.21435572001303,
+   "qps_seeds": [
+    475.7917626958428,
+    1102.215011240899,
+    786.7377415851254
+   ],
+   "query_time_s": 0.7133492333426451,
+   "query_time_s_std": 0.3061330777799833,
+   "query_time_s_seeds": [
+    1.0508798999944702,
+    0.4536320000188425,
+    0.6355358000146225
+   ],
+   "recall_at_1": 0.462,
+   "recall_at_1_std": 0.03304542328371661,
+   "recall_at_1_seeds": [
+    0.464,
+    0.494,
+    0.428
+   ],
+   "recall_at_10": 0.5872,
+   "recall_at_10_std": 0.009340235543068466,
+   "recall_at_10_seeds": [
+    0.5862,
+    0.597,
+    0.5784
+   ],
+   "recall_at_100": 0.7166,
+   "recall_at_100_std": 0.0023521054398134107,
+   "recall_at_100_seeds": [
+    0.7192,
+    0.71462,
+    0.71598
+   ],
+   "degradation_flag": "recall_at_1 dropped 53.80% > 1% threshold; recall_at_10 dropped 41.28% > 1% threshold; recall_at_100 dropped 28.34% > 1% threshold"
+  }
+ }
+]
